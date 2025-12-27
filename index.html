@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Music Page</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="player">
+    <div class="album">
+      <img src="Music_image.jpg" alt="Music Image">
+    </div>
+
+    <div class="song">
+      <h2>Selfie Pulla</h2>
+      <p>Thalapathy Vijay,Sunidhi Chauhan</p>
+    </div>
+
+    <div class="progress-area">
+      <div class="time">
+        <span>0:01</span>
+        <span>4:51</span>
+      </div>
+
+      <div class="bar">
+        <div class="fill"></div>
+      </div>
+    </div>
+
+    <input type="checkbox" id="play">
+
+    <div class="controls">
+      <div class="icon">⏮</div>
+
+      <label for="play" class="play">
+        <span class="play-icon">▶</span>
+        <span class="pause-icon">⏸</span>
+      </label>
+
+      <div class="icon">⏭</div>
+    </div>
+
+    <div class="volume">
+      <span>🔈</span>
+      <input type="range" min="0" max="100" value="70">
+      <span>🔊</span>
+    </div>
+
+  </div>
+
+</body>
+</html>
